@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    text-align: center;
+    
+}
+.form {
+    margin: 4px;
+}
+.fb-img {
+    width: 30%;
+
+}
+.login-container {
+    width: 350px;
+    margin: 3px auto;
+    box-shadow: 0 0 5px 3px rgba(0,0,0,0.5);
+    justify-content: center;
+    border-radius: 10px;
+    padding: 15px;
+    
+}
+
+input {
+    display: block;
+    width: 90%;
+    outline: none;
+    padding: 15px;
+    font-size: 24px;
+    border-radius: 10px;
+    border: solid rgba(0,0,0,0.1);
+    margin-top: 10px;
+}
+
+.button-btn {
+    width: 100%;
+    display: block;
+    padding: 15px 0;
+    justify-content: center;
+    margin-top: 15px;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #0866ff;
+
+}
+
+.forgot {
+ margin: 15px 0;
+ display: block;
+ font-family: Arial;
+ text-decoration: none;
+ color: #0866ff;
+ font-size: 14px;
+}
+
+.forgot:hover {
+text-decoration: underline;
+}
+
+.btn-account{
+    margin: 15px auto;
+    display: block;
+    padding: 15px ;
+    justify-content: center;
+    margin-top: 15px;
+    color: white;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+   background-color: #42b72a;
+
+}
+
+hr {
+    margin: 25px 0;
+    opacity: 0.3;
+}
+
+.under-text {
+    font-family: Arial;
+    font-size: 14px;
+}
+.create-page {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
